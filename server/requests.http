@@ -1,0 +1,37 @@
+### 一覧取得
+GET http://localhost:5000/api/exercises
+
+### 追加
+POST http://localhost:5000/api/exercises
+Content-Type: application/json
+
+{
+  "name": "アームカール"
+}
+
+### 種目名を変更する(存在する id)
+PUT http://localhost:5000/api/exercises/30001
+Content-Type: application/json
+
+{
+  "name": "デッドリフト"
+}
+
+### 存在しない id
+PUT http://localhost:5000/api/exercises/999999
+Content-Type: application/json
+
+{
+  "name": "テスト"
+}
+
+### 削除
+DELETE http://localhost:5000/api/exercises/60002
+
+### 空白だけの名前
+POST http://localhost:5000/api/exercises
+Content-Type: application/json
+
+{
+  "name": "   "
+}
